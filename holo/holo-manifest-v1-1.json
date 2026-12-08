@@ -1,0 +1,20 @@
+{
+ "artifacts": [
+  ".gitattributes",
+  "Dockerfile",
+  "README.md",
+  "assets",
+  "assets/szl-card",
+  "assets/szl-card/mesh-receipts.svg",
+  "assets/szl-card/org-context.svg",
+  "index.html",
+  "style.css"
+ ],
+ "generated_utc": "2026-11-26T23:33:24Z",
+ "head": "aa6a5fb512048afbdd9221561cacf14a853bf57b",
+ "kind": "space",
+ "renderer": "device stdlib fibonacci-axon v11",
+ "repo": "SZLHOLDINGS/szl-frontier-deck",
+ "schema": "szl-holo-card/v1.1-ds-sp",
+ "sig_namespace": "file"
+}
