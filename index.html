@@ -1,1 +1,159 @@
-[object Object]
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="theme-color" content="#080b12"/>
+<title>SZL Holdings — The Evidence Layer for Agentic AI</title>
+<style>
+:root{color-scheme:dark;--bg:#080b12;--surface:#111722;--edge:#71829b;--text:#f1f4f8;--muted:#aab7c9;--cyan:#8fd9d5;--gold:#e8c36a;--red:#ff8297;--green:#7fd9a0}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;overflow:hidden}
+.slide{display:none;height:100vh;padding:clamp(20px,6vw,80px);overflow:auto;max-width:1100px;margin:0 auto}
+.slide.on{display:block}
+.kicker{font:600 11px/1.6 ui-monospace,monospace;letter-spacing:.24em;color:var(--gold)}
+h1{font-size:clamp(28px,6vw,54px);line-height:1.1;margin:.3em 0}
+h2{font-size:clamp(22px,4vw,36px);margin:.2em 0 .5em}
+.muted{color:var(--muted)}
+.cols{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:20px}
+.card{border:1px solid var(--edge);background:var(--surface);border-radius:16px;padding:18px}
+.card b{color:var(--cyan)}
+.stat{font-size:clamp(28px,5vw,44px);font-weight:800;color:var(--cyan)}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}
+td,th{padding:8px;border-bottom:1px solid #22304a;text-align:left}
+th{color:var(--muted);text-transform:uppercase;font-size:11px;letter-spacing:.1em}
+.nav{position:fixed;bottom:14px;right:16px;display:flex;gap:8px;align-items:center;z-index:9}
+.nav button{background:var(--surface);color:var(--cyan);border:1px solid var(--edge);border-radius:10px;padding:8px 14px;cursor:pointer;font:inherit}
+.pg{position:fixed;bottom:20px;left:20px;color:var(--muted);font:12px ui-monospace,monospace;z-index:9}
+.bar{height:10px;border-radius:6px;background:#20293a;overflow:hidden;margin:8px 0}
+.bar>i{display:block;height:100%;background:var(--cyan)}
+.fail{color:var(--red)} .pass{color:var(--green)}
+ul{margin:.4em 0;padding-left:1.2em}
+footer.note{margin-top:26px;font-size:12px;color:var(--muted)}
+@media (max-width:600px){td,th{padding:5px 4px;font-size:12px}}
+</style>
+</head>
+<body>
+<main id="content">
+<div class="pg" id="pg">1 / 9</div>
+<div class="nav"><button onclick="go(-1)">←</button><button onclick="go(1)">→</button></div>
+
+<section class="slide on">
+  <p class="kicker">SZL HOLDINGS · EVIDENCE LAYER FOR AGENTIC AI</p>
+  <h1>Trust is not a promise.<br/>It's a receipt.</h1>
+  <p class="muted" style="max-width:640px">Estate counts change and are not a live inventory on this slide. Hash-chained khipu receipts, honesty measurements, and launch contracts are described below only where a source is named. This page does not stamp the estate LIVE.</p>
+  <div class="cols">
+    <div class="card"><div class="stat">247</div><b>estate assets</b><p class="muted">72 provenance-bound, inventoried in a machine-readable alignment manifest</p></div>
+    <div class="card"><div class="stat">5/5</div><b>frontier abstain score</b><p class="muted">cross-lab census: which open-weight leaders actually abstain when they should</p></div>
+    <div class="card"><div class="stat">16×</div><b>honesty gain</b><p class="muted">copy-constrained decoding moves the confabulation floor — training alone doesn't</p></div>
+  </div>
+  <footer class="note">Stephen P. Lutar Jr. · Founder & CTO · stephenlutar@szlholdings.com · github.com/szl-holdings · huggingface.co/SZLHOLDINGS</footer>
+</section>
+
+<section class="slide">
+  <p class="kicker">THE PROBLEM</p>
+  <h2>Every AI trust product is a claim without evidence</h2>
+  <div class="cols">
+    <div class="card"><b>Guardrails (runtime)</b><p class="muted">Datadog AI Guard, New Relic, Newton TRUST-ANCHOR: intercept and block. But their logs are just… logs. No one can verify the monitor was honest.</p></div>
+    <div class="card"><b>Alignment (training)</b><p class="muted">RLHF/constitutions: vibes with no provenance. The Kimi/Anthropic distillation fight shows nobody can prove what a model was trained on.</p></div>
+    <div class="card"><b>Compliance (2026–27)</b><p class="muted">EU AI Act, Korea's AI Basic Act, US hearings: all demand transparency. Nobody has a machine-verifiable answer.</p></div>
+  </div>
+  <p style="margin-top:20px">The gap is not better models. It's <b style="color:var(--cyan)">evidence</b>: tamper-evident, machine-verifiable, attached to everything.</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">THE SCIENCE · MEASURED, NOT CLAIMED</p>
+  <h2>The confabulation law</h2>
+  <table>
+    <tr><th>Finding</th><th>Evidence</th></tr>
+    <tr><td>The honesty floor (0.8B→14B) is <b>flat across 17× parameters</b></td><td>scale sweep: Qwen3-8B 1/6, 14B 1/6</td></tr>
+    <tr><td>Training doesn't move it (SFT/DPO/cookie-DPO)</td><td>doctrine battery: keyword 4/6 vs strict ~1/6</td></tr>
+    <tr><td>It's a <b>decoding property</b> — copy-constrained decoding moves it 16×</td><td>constrained decoding experiments</td></tr>
+    <tr><td>Failures are mostly <b>semantic illusions</b>, not confabulation (SI ≫ CF)</td><td>re-elicitation decomposition</td></tr>
+    <tr><td>Frontier alignment clears it: Claude 5/6, Qwen MoE 35B <span class="pass">5/5</span></td><td>cross-lab census, published receipts</td></tr>
+  </table>
+  <footer class="note">Published as receipted benchmarks in SZLHOLDINGS/model-eval-receipts. Every number above has a hash.</footer>
+</section>
+
+<section class="slide">
+  <p class="kicker">THE PRIMITIVE</p>
+  <h2>Khipu — the receipt format</h2>
+  <div class="cols">
+    <div class="card"><b>Hash-chained</b><p class="muted">Every record links to the last. Edits break the chain visibly.</p></div>
+    <div class="card"><b>ECDSA P-256 signed</b><p class="muted">Fleet keys; sign/verify live in the runtime (fail-closed 503).</p></div>
+    <div class="card"><b>Replay-hash gated</b><p class="muted">Every daemon loop and emit is gated on the chain verifying.</p></div>
+    <div class="card"><b>Already running 24/7</b><p class="muted">GPU energy attestation ledger, CI witnesses, eval receipts, launch admissions.</p></div>
+  </div>
+  <p style="margin-top:18px">One primitive, three implementations in production. Unify them and it's a database whose records prove themselves — <b style="color:var(--cyan)">KhipuDB</b>.</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">THE GATE</p>
+  <h2>Fail-closed launch contract</h2>
+  <ul>
+    <li><b>40-hex immutable revision pins</b> — HEAD rejected; every training run names its exact model, datasets, teacher.</li>
+    <li><b>Group-disjoint holdout</b> required — no evaluation leakage.</li>
+    <li><b>Operator admission receipts</b> — rights + license provenance before a single gradient step.</li>
+    <li><b>Corpus floor + DENIED_DATASETS</b> — casefolded denylist enforced, not advisory.</li>
+    <li><b>CLI overrides fail closed.</b></li>
+  </ul>
+  <p class="muted" style="margin-top:14px">Training counts are omitted here until they are dated and tied to a named receipt set. A polished slide is not a training record.</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">THE STACK · WITH NEWTON VENTURES</p>
+  <h2>Runtime enforcement + evidence layer = the complete stack</h2>
+  <div class="cols">
+    <div class="card"><b>Their half (TRUST-ANCHOR™)</b><p class="muted">Intercept → verify → enforce. Signed commands, geofences, safe states, TPM TEE, offline. Strong.</p></div>
+    <div class="card"><b>The gap</b><p class="muted">"Tamper-evident log" with no verification mechanism. "Hallucination" as a threat, but bounds-checking can't see in-bounds dishonesty. No model provenance. Binary allow/reject.</p></div>
+    <div class="card"><b>Our half (the upgrade)</b><p class="muted">Hash-chained P-256 khipu receipts, an immutable model pin, and graded trust labels (VERIFIED / UNVERIFIED / AGENT_GENERATED) are the claimed control surface. The original Khipu model card's declared 2/6 abstention gate is not upgraded by this slide and must not be advertised as a cleared abstain score.</p></div>
+  </div>
+  <p style="margin-top:16px">Live demo: <span style="color:var(--cyan)">huggingface.co/spaces/SZLHOLDINGS/newton-trust-upgrade</span> — watch command #5: in-bounds, but a measured hallucination. Bounds alone wave it through. We flag it.</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">THE ESTATE · CHECK EACH SURFACE; DO NOT STAMP ALL LIVE</p>
+  <h2>What's running right now</h2>
+  <table>
+    <tr><th>Surface</th><th>Status</th></tr>
+    <tr><td>a-11-oy.com — governed runtime (honest endpoint, khipu sign/verify)</td><td class="pass">LIVE</td></tr>
+    <tr><td>28 Hugging Face Spaces (killinchu drone intelligence, constellation, frontier labs)</td><td class="pass">RUNNING</td></tr>
+    <tr><td>SaladCloud fleet — RA3 training + cross-lab battery census on frontier open weights</td><td class="pass">RUNNING</td></tr>
+    <tr><td>Hatun-24: 24-hour doctrine+math training run → published candidate with receipts</td><td>STATUS NOT VERIFIED ON THIS PAGE</td></tr>
+    <tr><td>Receipted quantum chemistry (DeepQMC on NVIDIA, energy-attested ledger)</td><td class="pass">VERIFIED</td></tr>
+    <tr><td>x402 monetization (Cloudflare closed beta) — API/MCP/dataset pay-per-use</td><td class="pass">WIRING</td></tr>
+  </table>
+</section>
+
+<section class="slide">
+  <p class="kicker">THE MARKET</p>
+  <h2>Why now</h2>
+  <ul>
+    <li><b>2026 is the distillation-war year.</b> Anthropic vs Moonshot/DeepSeek; Korea eliminated Naver over foreign weights; Congress pressing US firms over Kimi. Everyone is demanding training provenance — we've shipped the format.</li>
+    <li><b>Agent observability is a $65B market rebranding itself around trust</b> (Datadog, New Relic, 2026) — none of it is verifiable.</li>
+    <li><b>Regulation lands 2027</b> (EU AI Act, AI Basic Act): law-abiding models need exactly this evidence layer.</li>
+    <li><b>Upstage proved the demand:</b> opened all training logs to survive a national audit. We productize that move.</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <p class="kicker">THE ASK</p>
+  <h2>One cracked dev. Two marketers. The evidence layer ships.</h2>
+  <div class="cols">
+    <div class="card"><b>What exists</b><p class="muted">The hardest parts are built and running: khipu signing, the launch contract, the measured law, the live estate, the Newton upgrade demo.</p></div>
+    <div class="card"><b>What's next</b><p class="muted">KhipuDB (self-proving records), safeagents guard plugin (receipted runtime guard), x402 settlement live, wet-lab co-authorships out after the new year.</p></div>
+    <div class="card"><b>Partner thesis</b><p class="muted">Newton has runtime enforcement + federal/UAS channels. SZL has the evidence layer + the science. Together: the complete, provable trust stack — first to market with receipts.</p></div>
+  </div>
+  <p style="margin-top:24px" class="muted">Zenodo: zenodo.org/records/20490218 · Ouroboros Thesis v21 (PURIQ-OS)</p>
+</section>
+
+<script>
+const slides=[...document.querySelectorAll(".slide")];let i=0;
+function show(){slides.forEach((s,j)=>s.classList.toggle("on",j===i));document.getElementById("pg").textContent=(i+1)+" / "+slides.length}
+function go(d){i=Math.min(slides.length-1,Math.max(0,i+d));show()}
+addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key===" ")go(1);if(e.key==="ArrowLeft")go(-1)});
+let tx=null;addEventListener("touchstart",e=>tx=e.touches[0].clientX);addEventListener("touchend",e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>60)go(dx<0?1:-1);tx=null});
+</script>
+</main>
+</body>
+</html>
